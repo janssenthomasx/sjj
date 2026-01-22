@@ -1,0 +1,12 @@
+/**
+ * Module: module_7607
+ * Original ID: 7607
+ */
+
+e => {
+
+    e.exports = function(e) {
+
+        return "number"  ==  typeof e  &&  e > -1  &&  e % 1  ==  0  &&  e  <=  9007199254740991
+    }
+}

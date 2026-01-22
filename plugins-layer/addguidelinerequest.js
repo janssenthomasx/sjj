@@ -1,0 +1,52 @@
+/**
+ * Module: AddGuideLineRequest
+ * Original ID: 615909
+ * Exports: AddGuideLineRequest
+ */
+
+(e, t, n) => {
+
+    "use strict";
+    var i = n(283673);
+    Object.defineProperty(t, "__esModule", {
+
+        value: !0
+    }),
+t.AddGuideLineRequest = void 0;
+var a = i(n(999944)),
+r = i(n(684190)),
+o = i(n(126007)),
+s = i(n(474653)),
+l = i(n(690294)),
+u = n(518193);
+
+function c(e, t, n) {
+
+    return t = (0, s.default)(t),
+    (0, o.default)(e, d() ? Reflect.construct(t, n  ||  [], (0, s.default)(e).constructor) : t.apply(e, n))
+}
+
+function d() {
+
+    try {
+
+        var e = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], (function() {
+        })))
+} catch (e) {
+}
+return (d = function() {
+
+    return !!e
+})()
+}
+t.AddGuideLineRequest = function(e) {
+
+    function t() {
+
+        return (0, r.default)(this, t),
+        c(this, t, arguments)
+    }
+return (0, l.default)(t, e),
+(0, a.default)(t)
+}(u.HSApp.ExtraordinarySketch2d.Request.AddGuideLineRequest)
+}
